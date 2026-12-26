@@ -225,3 +225,10 @@ body { color: #f3f7fc; font-family: 'Noto Sans Arabic', 'Segoe UI', Tahoma, sans
 @media (prefers-reduced-motion: reduce) {
   .study-sheet, .study-sheet.is-open, .study-sheet-backdrop, .study-fab { transition-duration: .01s; }
 }
+
+/* الفوتر */
+.study-footer { margin: 34px 0 0; padding: 18px 0 6px; border-top: 1px solid var(--study-line); text-align: center; }
+.study-footer-line { font-size: 14px; color: var(--study-dim); margin: 0 0 10px; }
+.study-footer-code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Courier New', monospace; font-size: 14px;
+  color: #b9c6d8; margin: 0; direction: ltr; unicode-bidi: isolate; letter-spacing: .2px; }
+.study-footer-name { color: #fb7185; }

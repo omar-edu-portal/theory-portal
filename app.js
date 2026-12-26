@@ -71,6 +71,13 @@
       (intro ? '<p class="study-intro">' + esc(intro) + '</p>' : '') + '</header>';
   }
 
+  function footer() {
+    return '<footer class="study-footer">' +
+      '<p class="study-footer-line">جميع الحقوق محفوظة © 2026</p>' +
+      '<p class="study-footer-code" dir="ltr">&lt;Designed by=<span class="study-footer-name">"Omar Ayman"</span> andPowered=true /&gt;</p>' +
+      '</footer>';
+  }
+
   function gate() {
     return '<div class="study-surface">' +
       '<header class="study-header"><h1 class="study-h1">أهلاً بيك</h1>' +
@@ -82,7 +89,7 @@
       '<input id="theory-name" class="study-input" autocomplete="off" placeholder="اسمك" value="' + esc(state.draft) + '" />' +
       '<button class="study-btn" type="button" data-action="start"' + (state.draft.trim() ? '' : ' disabled') + '>يلا نبدأ</button>' +
       '</div></section>' +
-      '<p class="study-closing">الاسم بيتحفظ على جهازك عشان متكتبهوش كل مرة.</p>' +
+      '<p class="study-closing">الاسم بيتحفظ على جهازك عشان متكتبهوش كل مرة.</p>' + footer() +
       '</div>';
   }
 
@@ -231,7 +238,7 @@
         '<p class="study-hello">أهلاً يا ' + esc(state.name) + '</p>' +
         (s ? '<section class="study-group"><h2 class="study-group-label">المادة</h2>' + subjectView(s) + '</section>'
            : '<section class="study-group"><h2 class="study-group-label">اختار المادة</h2><div class="study-grid">' + SUBJECTS.map(card).join('') + '</div></section>') +
-        '<p class="study-closing">المحتوى كله من كتب المقرر: الفيديو والملخص على درايف، والأسئلة متكتوبة من نفس الملخص.</p></div>' +
+        '<p class="study-closing">المحتوى كله من كتب المقرر: الفيديو والملخص على درايف، والأسئلة متكتوبة من نفس الملخص.</p>' + footer() + '</div>' +
         '<button type="button" class="study-fab" aria-label="المهام والجدول" aria-expanded="' + state.sheet + '" data-action="open-sheet">' +
         '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h4l2 2 4-4M4 15h4l2 2 4-4M14 8h6M14 16h6"/></svg></button>' +
         sheet();
