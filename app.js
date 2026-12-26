@@ -36,8 +36,7 @@
     picks: [],
     finished: false,
     sheet: false,
-    videosOpen: true,
-    pdfOpen: false
+    videosOpen: true
   };
 
   var app = document.getElementById('app');
@@ -47,16 +46,6 @@
   function subjectById(id) {
     for (var i = 0; i < SUBJECTS.length; i++) if (SUBJECTS[i].id === id) return SUBJECTS[i];
     return null;
-  }
-
-  function pagesOf(id) {
-    var s = subjectById(id);
-    if (!s || !s.pdf) return [];
-    var out = [];
-    for (var i = 1; i <= s.pdf.pages; i++) {
-      out.push('pages/' + id + '-' + (i < 10 ? '0' + i : String(i)) + '.webp');
-    }
-    return out;
   }
 
   function header(fact, intro) {
@@ -76,7 +65,7 @@
     return '<div class="study-surface">' +
       '<header class="study-header"><h1 class="study-h1">أهلاً بيك</h1>' +
       '<p class="study-fact">ثمانية مواد · من ٣١ ديسمبر لـ ٢١ يناير</p>' +
-      '<p class="study-intro">اكتب اسمك الأول، وبعدها هتلاقي كل مواد النظري بالترتيب: فيديو الشرح، وملخص الـPDF كامل جوه الموقع، وتلات امتحانات لكل مادة.</p></header>' +
+      '<p class="study-intro">اكتب اسمك الأول، وبعدها هتلاقي كل مواد النظري بالترتيب: فيديو الشرح، وملخص الـPDF على درايف، وتلات امتحانات لكل مادة.</p></header>' +
       '<section class="study-group"><h2 class="study-group-label">قبل ما نبدأ</h2>' +
       '<div class="study-gate">' +
       '<label class="study-gate-label" for="theory-name">اكتب اسمك وندخل على المواد</label>' +
@@ -159,18 +148,11 @@
         '<p class="study-hint">دوس على الجزء وهيتفتح على درايف في تاب جديد. اتفرج بالترتيب.</p></div>' : '') + '</div>';
 
     if (s.pdf) {
-      var pages = pagesOf(s.id).map(function (src, k) {
-        return '<figure class="study-page"><img src="' + src + '" alt="صفحة ' + arNum(k + 1) + ' من ملخص ' + esc(s.name) + '" loading="lazy" decoding="async" />' +
-          '<figcaption>' + arNum(k + 1) + ' / ' + arNum(s.pdf.pages) + '</figcaption></figure>';
-      }).join('');
-      out += '<div class="study-acc' + (state.pdfOpen ? ' is-open' : '') + '">' +
-        '<button type="button" class="study-acc-head" data-action="toggle-pdf" aria-expanded="' + state.pdfOpen + '">' +
-        '<span class="study-acc-titles"><span class="study-acc-title">ملخص المادة (PDF)</span>' +
-        '<span class="study-acc-sub">' + arNum(s.pdf.pages) + ' صفحة · يتقرأ جوه الموقع أو تفتحه للطباعة</span></span>' +
-        '<span class="study-acc-chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></button>' +
-        (state.pdfOpen ? '<div class="study-acc-body"><a class="study-link" href="' + drive(s.pdf.id) + '" target="_blank" rel="noopener">افتح ملف الـPDF للطباعة</a>' +
-          '<p class="study-hint">الصفحات تحت زي ما هي في الملف بالظبط — انزل بالصفحة اللي انت فيها.</p>' +
-          '<div class="study-pages">' + pages + '</div></div>' : '') + '</div>';
+      out += '<a class="study-pdfbtn" href="' + drive(s.pdf.id) + '" target="_blank" rel="noopener" style="border-right-color:' + s.accent + '">' +
+        '<span class="study-pdfbtn-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h8l4 4v16H6z"/><path d="M14 2v4h4"/></svg></span>' +
+        '<span class="study-pdfbtn-tx"><span class="study-pdfbtn-t">افتح ملخص الـPDF</span>' +
+        '<span class="study-pdfbtn-s">' + arNum(s.pdf.pages) + ' صفحة · بيتفتح على درايف في تاب جديد</span></span>' +
+        '<span class="study-pdfbtn-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>';
     }
 
     if (s.quiz.length) {
@@ -220,7 +202,7 @@
     } else {
       var s = state.subject ? subjectById(state.subject) : null;
       body = '<div class="study-surface">' +
-        header('ثمانية مواد · من ٣١ ديسمبر لـ ٢١ يناير', 'اختار المادة بالترتيب، وبعدها تلاقي فيديو الشرح وملخص الـPDF كامل وتلات امتحانات عليها.') +
+        header('ثمانية مواد · من ٣١ ديسمبر لـ ٢١ يناير', 'اختار المادة بالترتيب، وبعدها تلاقي فيديو الشرح وملخص الـPDF وتلات امتحانات عليها.') +
         '<p class="study-hello">أهلاً يا ' + esc(state.name) + '</p>' +
         (s ? '<section class="study-group"><h2 class="study-group-label">المادة</h2>' + subjectView(s) + '</section>'
            : '<section class="study-group"><h2 class="study-group-label">اختار المادة</h2><div class="study-grid">' + ORDERED.map(card).join('') + '</div></section>') +
@@ -260,14 +242,12 @@
       if (!n) return;
       state.name = n; write(NAME_KEY, n); render();
     } else if (a === 'open-subject') {
-      state.subject = el.getAttribute('data-id'); state.quizIdx = null; state.videosOpen = true; state.pdfOpen = false;
+      state.subject = el.getAttribute('data-id'); state.quizIdx = null; state.videosOpen = true;
       render(); window.scrollTo(0, 0);
     } else if (a === 'back') {
       state.subject = null; state.quizIdx = null; render(); window.scrollTo(0, 0);
     } else if (a === 'toggle-videos') {
       state.videosOpen = !state.videosOpen; render(true);
-    } else if (a === 'toggle-pdf') {
-      state.pdfOpen = !state.pdfOpen; render(true);
     } else if (a === 'open-quiz') {
       var i = +el.getAttribute('data-i');
       state.quizIdx = state.quizIdx === i ? null : i;

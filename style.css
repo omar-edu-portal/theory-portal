@@ -88,10 +88,6 @@ body { color: #f3f7fc; font-family: 'Noto Sans Arabic', 'Segoe UI', Tahoma, sans
 .study-video-play svg { width: 22px; height: 22px; }
 
 /* الملخص */
-.study-pages { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
-.study-page { margin: 0; }
-.study-page img { width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid var(--study-line); background: #fff; }
-.study-page figcaption { font-size: 13px; color: var(--study-dim); margin-top: 6px; text-align: left; direction: ltr; }
 
 /* الأكورديون */
 .study-acc { display: flex; flex-direction: column; gap: 10px; margin: 0 0 14px; }
@@ -106,6 +102,19 @@ body { color: #f3f7fc; font-family: 'Noto Sans Arabic', 'Segoe UI', Tahoma, sans
 .study-acc-chev svg { width: 18px; height: 18px; }
 .study-acc.is-open .study-acc-chev { transform: rotate(180deg); }
 .study-acc-body { display: flex; flex-direction: column; gap: 10px; }
+.study-pdfbtn { display: flex; align-items: center; gap: 13px; text-decoration: none;
+  background: var(--study-card); border: 1px solid var(--study-line); border-right-width: 4px; border-radius: 16px;
+  padding: 15px 16px; color: var(--study-ink); margin: 0 0 14px; }
+.study-pdfbtn:active { transform: scale(.995); }
+.study-pdfbtn:focus-visible { outline: 3px solid var(--study-accent); outline-offset: 2px; }
+.study-pdfbtn-ic { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; flex: 0 0 40px;
+  border-radius: 12px; background: var(--study-card-2); color: #9ec5ff; }
+.study-pdfbtn-ic svg { width: 21px; height: 21px; }
+.study-pdfbtn-tx { display: flex; flex-direction: column; gap: 3px; flex: 1; min-width: 0; }
+.study-pdfbtn-t { font-weight: 700; font-size: 16.5px; }
+.study-pdfbtn-s { font-size: 13.5px; color: var(--study-dim); line-height: 1.45; }
+.study-pdfbtn-go { display: inline-flex; color: var(--study-dim); }
+.study-pdfbtn-go svg { width: 18px; height: 18px; }
 
 /* الامتحانات */
 .study-quizgrid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 6px; }
@@ -196,14 +205,12 @@ body { color: #f3f7fc; font-family: 'Noto Sans Arabic', 'Segoe UI', Tahoma, sans
   .study-btn { flex: 0 0 auto; width: auto; align-self: center; }
   .study-row { flex-direction: row; }
   .study-videos { display: grid; grid-template-columns: 1fr 1fr; }
-  .study-pages { display: grid; grid-template-columns: 1fr 1fr; }
 }
 @media (min-width: 900px) {
   
   .study-grid { grid-template-columns: repeat(4, 1fr); gap: 14px; }
   .study-cardname { font-size: 18px; }
   .study-videos { grid-template-columns: repeat(3, 1fr); }
-  .study-pages { grid-template-columns: 1fr 1fr; gap: 18px; }
   .study-p { font-size: 17.5px; }
   .study-fab { left: 20px; width: 58px; height: 58px; }
   .study-sheet { top: 14px; bottom: 76px; left: 16px; right: auto; width: 404px; max-height: none; border-radius: 20px;
