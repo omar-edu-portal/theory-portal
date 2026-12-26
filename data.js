@@ -5,7 +5,7 @@ const drive = (id) => 'https://drive.google.com/file/d/' + id + '/view';
 
 const SUBJECTS = [
   {
-    id: 'tarbawi', name: 'مدخل إلى العلوم التربوية', exam: 'الخميس ٣١ ديسمبر ٢٠٢٦', examISO: '2026-12-31',
+    id: 'tarbawi', name: 'مدخل إلى العلوم التربوية', exam: 'الخميس ٣١ ديسمبر ٢٠٢٦ · من ١ الضهر لـ ٣ العصر', examISO: '2026-12-31',
     lecturer: 'أ.د أشرف رجب الريدي · أ.م.د سحر برعي · د. أمل رجاء سيف', accent: '#f5a524',
     folder: 'https://drive.google.com/drive/folders/1h5o4vgkJys9KS_GPRyrDyQ_yCgzI45Ga',
     videos: [
@@ -19,7 +19,7 @@ const SUBJECTS = [
     pdf: { id: '10iHZVZdRm0g3YEkgFFl5sQxKS3idik-j', pages: 46 }, ready: true
   },
   {
-    id: 'manahig', name: 'المناهج وتنظيمها', exam: 'الأحد ٣ يناير ٢٠٢٧', examISO: '2027-01-03',
+    id: 'manahig', name: 'المناهج وتنظيمها', exam: 'الأحد ٣ يناير ٢٠٢٧ · من ١ الضهر لـ ٣ العصر', examISO: '2027-01-03',
     lecturer: 'أ.د أشرف رجب الريدي · أ.م.د سحر برعي · د. أمل رجاء سيف', accent: '#a78bfa',
     folder: 'https://drive.google.com/drive/folders/1e19VEX63gHih5y8pqfGiRPUkOoxe0Wuy',
     videos: [
@@ -30,7 +30,7 @@ const SUBJECTS = [
     pdf: { id: '1TY4fkJpgz2zVn__8wJPiAcgJFvZHAuHY', pages: 102 }, ready: true
   },
   {
-    id: 'edtech', name: 'مدخل إلى تكنولوجيا التعليم', exam: 'الثلاثاء ٥ يناير ٢٠٢٧', examISO: '2027-01-05',
+    id: 'edtech', name: 'مدخل إلى تكنولوجيا التعليم', exam: 'الثلاثاء ٥ يناير ٢٠٢٧ · من ١ الضهر لـ ٣ العصر', examISO: '2027-01-05',
     lecturer: 'أ.د زينب محمد أمين', accent: '#4cc9f0',
     folder: 'https://drive.google.com/drive/folders/1xRtBHJv-cKPqD4-yZutNNQVjIvdBOR59',
     videos: [
@@ -40,7 +40,7 @@ const SUBJECTS = [
     pdf: { id: '1vr7WMaM3axelh2-e9M0lYHfT5o3j2MXV', pages: 76 }, ready: true
   },
   {
-    id: 'photo', name: 'أساسيات التصوير الرقمي', exam: 'الأحد ١٠ يناير ٢٠٢٧', examISO: '2027-01-10',
+    id: 'photo', name: 'أساسيات التصوير الرقمي', exam: 'الثلاثاء ١٢ يناير ٢٠٢٧ · من ١ الضهر لـ ٣ العصر', examISO: '2027-01-12',
     lecturer: 'أ.م.د محمد أبو الليل عبد الوكيل', accent: '#34d399',
     folder: 'https://drive.google.com/drive/folders/1fvtyOdlmlJFx6KSwa0lpLdc8iD06Ch1c',
     videos: [
@@ -50,7 +50,7 @@ const SUBJECTS = [
     pdf: { id: '1K3Zup4tpI-qLgXZ4DoSbt8NI9-2vgX-r', pages: 45 }, ready: true
   },
   {
-    id: 'cs', name: 'مقدمة في علوم الحاسب', exam: 'الثلاثاء ١٢ يناير ٢٠٢٧', examISO: '2027-01-12',
+    id: 'cs', name: 'مقدمة في علوم الحاسب وتكنولوجيا المعلومات', exam: 'الأحد ١٠ يناير ٢٠٢٧ · من ١ الضهر لـ ٣ العصر', examISO: '2027-01-10',
     lecturer: 'أ.د ممدوح عبد الحميد إبراهيم', accent: '#f472b6',
     folder: 'https://drive.google.com/drive/folders/1KAO8xWnElyRFF1lwguJF_GK3QH9JiSrS',
     videos: [
@@ -60,7 +60,7 @@ const SUBJECTS = [
     pdf: { id: '1iUZHUBKn5srfayLholM6H6TP5fWjL4ML', pages: 52 }, ready: true
   },
   {
-    id: 'comm', name: 'مهارات التواصل', exam: 'الخميس ١٤ يناير ٢٠٢٧', examISO: '2027-01-14',
+    id: 'comm', name: 'مهارات التواصل', exam: 'الخميس ١٤ يناير ٢٠٢٧ · من ١ الضهر لـ ٣ العصر', examISO: '2027-01-14',
     lecturer: 'أ.د أدهم كامل نصر · د. أسماء محمود', accent: '#fbbf24',
     folder: 'https://drive.google.com/drive/folders/1Vd3e9D43KMRw_S-Pe-Qqnm-Y627lkDL1',
     videos: [
@@ -70,7 +70,7 @@ const SUBJECTS = [
     pdf: { id: '1rFW1P9-tLe8jv6waNFOkx7tO7QwCyqnH', pages: 40 }, ready: true
   },
   {
-    id: 'masader', name: 'مصادر التعلم الرقمية', exam: 'الأحد ١٧ يناير ٢٠٢٧', examISO: '2027-01-17',
+    id: 'masader', name: 'مصادر التعلم الرقمية', exam: 'الأحد ١٧ يناير ٢٠٢٧ · من ١ الضهر لـ ٣ العصر', examISO: '2027-01-17',
     lecturer: 'د. سعودي صالح عبد العليم', accent: '#60a5fa',
     folder: 'https://drive.google.com/drive/folders/12jKs9idXMGPaPz1CAfqVHNeWuyLWhv2S',
     videos: [
@@ -90,4 +90,3 @@ const SUBJECTS = [
   return s;
 });
 
-const DAILY_TASKS = ['اتفرج على جزء من فيديو الشرح', 'اقرأ صفحتين من الملخص', 'حل امتحان من التلاتة'];

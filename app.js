@@ -1,5 +1,5 @@
 (function () {
-  var NAME_KEY = 'theory-name.v1', DONE_KEY = 'theory-done.v1', TASKS_KEY = 'theory-tasks.v1';
+  var NAME_KEY = 'theory-name.v1', EXAM_TIME = 'من ١ الضهر لـ ٣ العصر';
 
   function read(key, fallback) {
     try { var v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; } catch (e) { return fallback; }
@@ -27,11 +27,6 @@
     if (n < 11) return 'فاضل ' + arNum(n) + ' أيام';
     return 'فاضل ' + arNum(n) + ' يوم';
   }
-  function tick(on) {
-    return '<span class="study-tick' + (on ? ' is-on' : '') + '" aria-hidden="true">' +
-      (on ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>' : '') + '</span>';
-  }
-
   var state = {
     name: (read(NAME_KEY, '') || '').trim(),
     draft: '',
@@ -42,13 +37,12 @@
     finished: false,
     sheet: false,
     videosOpen: true,
-    pdfOpen: false,
-    done: read(DONE_KEY, {}) || {},
-    tasks: read(TASKS_KEY, {}) || {}
+    pdfOpen: false
   };
 
   var app = document.getElementById('app');
   var T = today();
+  var ORDERED = SUBJECTS.slice().sort(function (a, b) { return a.examISO.localeCompare(b.examISO); });
 
   function subjectById(id) {
     for (var i = 0; i < SUBJECTS.length; i++) if (SUBJECTS[i].id === id) return SUBJECTS[i];
@@ -194,35 +188,27 @@
   }
 
   function sheet() {
-    var up = SUBJECTS.filter(function (s) { return daysUntil(s.examISO, T) >= 0; })
-      .sort(function (a, b) { return a.examISO.localeCompare(b.examISO); })[0] || null;
-    var tasks = state.tasks[T] || {};
-    var taskHtml = DAILY_TASKS.map(function (t, k) {
-      var on = !!tasks['t' + k];
-      return '<button type="button" class="study-todoitem' + (on ? ' is-on' : '') + '" data-action="toggle-task" data-k="t' + k + '">' + tick(on) + '<span>' + esc(t) + '</span></button>';
+    var rows = ORDERED.map(function (s) {
+      var base = s.exam.split(' · ')[0];
+      var bits = base.split(' ');
+      var day = bits[0];
+      var date = bits.slice(1).join(' ');
+      return '<tr>' +
+        '<td class="study-exam-name">' + esc(s.name) + '</td>' +
+        '<td class="study-exam-day">' + esc(day) + '</td>' +
+        '<td class="study-exam-date">' + esc(date) + '<span class="study-exam-time">' + esc(EXAM_TIME) + '</span></td>' +
+        '</tr>';
     }).join('');
-    var sched = SUBJECTS.map(function (s) {
-      var on = !!state.done[s.id];
-      var left = daysUntil(s.examISO, T);
-      return '<button type="button" class="study-schedrow' + (on ? ' is-on' : '') + '" data-action="toggle-done" data-id="' + s.id + '">' + tick(on) +
-        '<span class="study-schedname">' + esc(s.name) + '</span>' +
-        '<span class="study-schedmeta">' + esc(s.exam) + (left > 0 ? ' · ' + daysLeftLabel(left) : '') + '</span></button>';
-    }).join('');
-    var doneCount = SUBJECTS.filter(function (s) { return !!state.done[s.id]; }).length;
-    var upcoming = up ? (daysUntil(up.examISO, T) === 0 ? 'النهارده امتحان ' + up.name + ' — بالتوفيق' :
-      'أقرب امتحان: ' + up.name + ' — ' + up.exam + ' · ' + daysLeftLabel(daysUntil(up.examISO, T))) : 'الامتحانات خلصت كلها — بالتوفيق';
 
     return '<div class="study-sheet-backdrop' + (state.sheet ? ' is-open' : '') + '" data-action="close-sheet" aria-hidden="true"></div>' +
-      '<div class="study-sheet' + (state.sheet ? ' is-open' : '') + '" role="dialog" aria-modal="true" aria-label="المهام والجدول" aria-hidden="' + (!state.sheet) + '">' +
+      '<div class="study-sheet' + (state.sheet ? ' is-open' : '') + '" role="dialog" aria-modal="true" aria-label="جدول الامتحانات" aria-hidden="' + (!state.sheet) + '">' +
       '<div class="study-sheet-grip" aria-hidden="true"></div>' +
-      '<div class="study-sheet-head"><h2 class="study-sheet-title">المهام والجدول</h2>' +
+      '<div class="study-sheet-head"><h2 class="study-sheet-title">جدول الامتحانات</h2>' +
       '<button type="button" class="study-sheet-close" data-action="close-sheet" aria-label="اقفل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>' +
-      '<div class="study-sheet-body"><h3 class="study-sheet-h">مهام اليوم</h3>' +
-      '<p class="study-p study-meta">' + esc(upcoming) + '</p>' +
-      '<div class="study-todo">' + taskHtml + '</div>' +
-      '<p class="study-hint">المهام دي بتتصفّر لوحدها كل يوم.</p>' +
-      '<h3 class="study-sheet-h">الجدول</h3><div class="study-sched">' + sched + '</div>' +
-      '<p class="study-hint">' + (doneCount === 0 ? 'لسه ما علّمتش على حاجة — دوس على المادة لما تخلصها.' : 'خلصت ' + arNum(doneCount) + ' من ' + arNum(SUBJECTS.length) + '.') + '</p>' +
+      '<div class="study-sheet-body">' +
+      '<p class="study-exam-note">الامتحانات كلها من ١ الضهر لـ ٣ العصر.</p>' +
+      '<table class="study-exam-table"><thead><tr><th>المادة</th><th>اليوم</th><th>التاريخ</th></tr></thead><tbody>' + rows + '</tbody></table>' +
+      '<p class="study-hint">المواعيد كلها من جدول شؤون التعليم والطلاب الرسمي.</p>' +
       '</div></div>';
   }
 
@@ -237,10 +223,10 @@
         header('ثمانية مواد · من ٣١ ديسمبر لـ ٢١ يناير', 'اختار المادة بالترتيب، وبعدها تلاقي فيديو الشرح وملخص الـPDF كامل وتلات امتحانات عليها.') +
         '<p class="study-hello">أهلاً يا ' + esc(state.name) + '</p>' +
         (s ? '<section class="study-group"><h2 class="study-group-label">المادة</h2>' + subjectView(s) + '</section>'
-           : '<section class="study-group"><h2 class="study-group-label">اختار المادة</h2><div class="study-grid">' + SUBJECTS.map(card).join('') + '</div></section>') +
+           : '<section class="study-group"><h2 class="study-group-label">اختار المادة</h2><div class="study-grid">' + ORDERED.map(card).join('') + '</div></section>') +
         '<p class="study-closing">المحتوى كله من كتب المقرر: الفيديو والملخص على درايف، والأسئلة متكتوبة من نفس الملخص.</p>' + footer() + '</div>' +
-        '<button type="button" class="study-fab" aria-label="المهام والجدول" aria-expanded="' + state.sheet + '" data-action="open-sheet">' +
-        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h4l2 2 4-4M4 15h4l2 2 4-4M14 8h6M14 16h6"/></svg></button>' +
+        '<button type="button" class="study-fab" aria-label="جدول الامتحانات" aria-expanded="' + state.sheet + '" data-action="open-sheet">' +
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></button>' +
         sheet();
     }
     app.innerHTML = '<div class="study-root" dir="rtl">' + body + '</div>';
@@ -304,14 +290,6 @@
       state.sheet = true; render(true);
     } else if (a === 'close-sheet') {
       state.sheet = false; render(true);
-    } else if (a === 'toggle-task') {
-      var key = el.getAttribute('data-k');
-      var day = state.tasks[T] || {};
-      day[key] = !day[key];
-      state.tasks[T] = day; write(TASKS_KEY, state.tasks); render(true);
-    } else if (a === 'toggle-done') {
-      var id = el.getAttribute('data-id');
-      state.done[id] = !state.done[id]; write(DONE_KEY, state.done); render(true);
     }
   });
 

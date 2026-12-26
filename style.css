@@ -142,25 +142,22 @@ body { color: #f3f7fc; font-family: 'Noto Sans Arabic', 'Segoe UI', Tahoma, sans
 .study-rev-pick { font-size: 15px; color: var(--study-dim); margin: 0 0 6px; }
 .study-rev-why { font-size: 15.5px; line-height: 1.9; color: var(--study-dim); margin: 0; }
 
-/* المهام والجدول */
-.study-todo { display: flex; flex-direction: column; gap: 10px; }
-.study-todoitem { display: flex; align-items: center; gap: 12px; text-align: right;
-  background: var(--study-card); border: 1px solid var(--study-line); border-radius: 14px;
-  padding: 14px 16px; color: var(--study-ink); font-family: inherit; font-size: 17px; cursor: pointer; }
-.study-todoitem.is-on { background: var(--study-card-2); border-color: #34d399; }
-.study-todoitem.is-on > span:nth-child(2) { text-decoration: line-through; color: var(--study-dim); }
-.study-tick { width: 28px; height: 28px; flex: 0 0 28px; border-radius: 9px; border: 1.5px solid var(--study-line);
-  display: inline-flex; align-items: center; justify-content: center; color: #05070d; }
-.study-tick.is-on { background: #34d399; border-color: #34d399; }
-.study-tick svg { width: 18px; height: 18px; }
-.study-sched { display: flex; flex-direction: column; gap: 8px; }
-.study-schedrow { display: grid; grid-template-columns: 28px 1fr auto; align-items: center; gap: 12px; text-align: right;
-  background: var(--study-card); border: 1px solid var(--study-line); border-radius: 14px;
-  padding: 12px 16px; color: var(--study-ink); font-family: inherit; font-size: 16.5px; cursor: pointer; }
-.study-schedrow.is-on { background: var(--study-card-2); border-color: #7ee2b8; }
-.study-schedname { font-weight: 700; line-height: 1.5; }
-.study-schedrow.is-on .study-schedname { color: #7ee2b8; }
-.study-schedmeta { font-size: 14px; color: var(--study-dim); white-space: nowrap; }
+/* جدول الامتحانات */
+.study-exam-note { font-size: 14.5px; font-weight: 700; color: #cfe0ff; text-align: center;
+  background: var(--study-card-2); border: 1px solid var(--study-line); border-radius: 13px;
+  padding: 11px 12px; margin: 0 0 12px; }
+.study-exam-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.study-exam-table th { font-size: 12.5px; font-weight: 700; color: var(--study-dim); text-align: right;
+  padding: 0 8px 8px; border-bottom: 1px solid var(--study-line); }
+.study-exam-table th:nth-child(1) { width: 48%; }
+.study-exam-table th:nth-child(2) { width: 20%; }
+.study-exam-table th:nth-child(3) { width: 32%; }
+.study-exam-table td { padding: 11px 8px; border-bottom: 1px solid var(--study-line); vertical-align: top; }
+.study-exam-table tbody tr:last-child td { border-bottom: none; }
+.study-exam-name { font-size: 15px; font-weight: 700; line-height: 1.6; color: var(--study-ink); }
+.study-exam-day { font-size: 14px; color: #cfe0ff; line-height: 1.6; }
+.study-exam-date { font-size: 14px; color: var(--study-dim); line-height: 1.6; }
+.study-exam-time { display: block; font-size: 12.5px; color: #9ec5ff; margin-top: 3px; white-space: nowrap; }
 
 .study-fab { position: fixed; z-index: 60; left: 14px; top: 50%; transform: translateY(-50%);
   width: 56px; height: 56px; border-radius: 50%; border: none; padding: 0;
@@ -189,13 +186,6 @@ body { color: #f3f7fc; font-family: 'Noto Sans Arabic', 'Segoe UI', Tahoma, sans
 .study-sheet-body > .study-sheet-h:first-child { margin-top: 0; }
 .study-sheet .study-p { font-size: 15.5px; line-height: 1.8; margin: 0 0 10px; }
 .study-sheet .study-hint { font-size: 14px; margin: 10px 0 0; }
-.study-sheet .study-todo, .study-sheet .study-sched { display: flex; flex-direction: column; gap: 9px; }
-.study-sheet .study-todoitem { background: var(--study-card-2); border-radius: 13px; padding: 12px 14px; font-size: 16px; }
-.study-sheet .study-schedrow { display: grid; grid-template-columns: 26px 1fr; grid-template-areas: "tick name" "tick meta";
-  align-items: center; gap: 1px 10px; background: var(--study-card-2); border-radius: 13px; padding: 11px 14px; font-size: 15.5px; }
-.study-sheet .study-schedrow .study-tick { grid-area: tick; }
-.study-sheet .study-schedrow .study-schedname { grid-area: name; }
-.study-sheet .study-schedrow .study-schedmeta { grid-area: meta; font-size: 13px; line-height: 1.5; white-space: normal; }
 
 @media (min-width: 640px) {
   .study-grid { grid-template-columns: 1fr 1fr; }
