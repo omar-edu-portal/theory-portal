@@ -23,8 +23,8 @@ const SUBJECTS = [
     lecturer: 'أ.د أشرف رجب الريدي · أ.م.د سحر برعي · د. أمل رجاء سيف', accent: '#a78bfa',
     folder: 'https://drive.google.com/drive/folders/1e19VEX63gHih5y8pqfGiRPUkOoxe0Wuy',
     videos: [
-      ['الجزء الأول','1KuOewNAUuKEKTpP1Lg2HbPTdUle6rkI_'],['الجزء الثاني','1BnD1ogfMWnkPcTW-NbjhkEkEU29l5o6b'],
-      ['الجزء الثالث','1k2N3DNVaXrlVUFxdU4-Y2yxbvth1cQ3V'],['الجزء الرابع','1D_z_GXLn2zG8H0ANEpJsf6HiXd__arLh'],
+      ['الجزء الأول','1diKxiHBtmm-XM_IeT-_8mga0Mw_to10D'],['الجزء الثاني','1vEn5IBfHEFyRTwgwXjw_2TH7zPe1LErA'],
+      ['الجزء الثالث','1IAsQm28hP6SpwlPUQsQAJfDjVMEa584p'],['الجزء الرابع','12NQXmqV9cfCMIffdMRTSeEIIdYfp-sm7'],
       ['الجزء الخامس','1lGtZYkU3oF2rx5I0Q240U96OC6si5t7z'],['الجزء السادس','1k4d30-eMyXqge6R7Zr_A27ZyFak1kt47']
     ],
     pdf: { id: '1TY4fkJpgz2zVn__8wJPiAcgJFvZHAuHY', pages: 102 }, ready: true
