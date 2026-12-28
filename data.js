@@ -29,16 +29,15 @@ const SUBJECTS = [
 ['الجزء الخامس','1en8h56Zjio1c05VNLhRiULi4tWeoaqMw'],['الجزء السادس','1ljSYvvoMvBXY6NA3OHq-luhq4fNLmilS'],
 ['الجزء السابع','1S9CgW9gKRcNplVlgjMoDSMsW4f_OBE8Q'],['الجزء الثامن','1cgMswbUcfKRYqQI-H6h_fDAy37-3o3BS'],
 ['الجزء التاسع','1s7MgWkvd-uu5iPukX8KOGtYhIV13-Ume'],['الجزء العاشر','1g6cn6q6KImTEicSuqLNNzyj4UEY1Yc43'],
-['الجزء الحادي عشر','1mGrrfT1JC-Z5B3WMNMdHByI4_5GXvRDw'],['الجزء الثاني عشر','1k6ycstwAetniHv1NW07w2oQiQB0YdHTV']
+['الجزء الحادي عشر','1mGrrfT1JC-Z5B3WMNMdHByI4_5GXvRDw'],['الجزء الثاني عشر','1k6ycstwAetniHv1NW07w2oQiQB0YdHTV'],
+['الجزء الثالث عشر','16urKNnD4vcvlAJqjzsqu9f7Py671wPoD'],['الجزء الرابع عشر','1NMgIDfYl1pZBWY1aSTTiAwnv7xMmn8Ut'],
+['الجزء الخامس عشر','1zBhbEZ4SUnkRQX6dfF-zVDAOy9bTrh9-'],['الجزء السادس عشر','114rIPdskEOMMWPQPqu2LM-J4d6ucKcZe'],
+['الجزء السابع عشر','13644yMFwAmDmNYkDlWv1gl-US7vRzpNq'],['الجزء الثامن عشر','12jyvBGDQXzotptk-45VCJRbPr_I8g8hO'],
+['الجزء التاسع عشر','1zHSmHGxC8wmEJ0Wkw6paArOvtCCyZ0Gb'],['الجزء العشرون','1zK7SCPunPe9De9Q2PNYMK5-Gxyi1OGmF'],
+['الجزء الحادي والعشرون','1oPgeRvXRr1ykQbBSDzUVrp5qpgMr1Zfg']
     ],
-    embed: true, wip: true,
-    oldVideos: [
-      ['الجزء الأول','1diKxiHBtmm-XM_IeT-_8mga0Mw_to10D'],['الجزء الثاني','1vEn5IBfHEFyRTwgwXjw_2TH7zPe1LErA'],
-      ['الجزء الثالث','1IAsQm28hP6SpwlPUQsQAJfDjVMEa584p'],['الجزء الرابع','12NQXmqV9cfCMIffdMRTSeEIIdYfp-sm7'],
-      ['الجزء الخامس','1lGtZYkU3oF2rx5I0Q240U96OC6si5t7z'],['الجزء السادس','1k4d30-eMyXqge6R7Zr_A27ZyFak1kt47']
-    ],
-    embed: true, wip: true,
-    pdf: { id: '1TY4fkJpgz2zVn__8wJPiAcgJFvZHAuHY', pages: 102 }, ready: true
+    embed: true,
+    embed: true, embed: true, pdf: { id: '1TY4fkJpgz2zVn__8wJPiAcgJFvZHAuHY', pages: 102 }, ready: true
   },
   {
     id: 'edtech', name: 'مدخل إلى تكنولوجيا التعليم', exam: 'الثلاثاء ٥ يناير ٢٠٢٧ · من ١ الضهر لـ ٣ العصر', examISO: '2027-01-05',
