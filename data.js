@@ -27,8 +27,11 @@ const SUBJECTS = [
 ['الجزء الأول','1jr_wujLdhzA47RRByGxIeg8tUwzJfcfn'],['الجزء الثاني','13_ai2koU4HtZ-ktV2rc9CrJBLQF0gYgA'],
 ['الجزء الثالث','16074tfQFelBPHojBniRBG-hSqsm8-EzF'],['الجزء الرابع','1V6f012cyOUeeFi2V7B3R6jgsboteT2TF'],
 ['الجزء الخامس','1en8h56Zjio1c05VNLhRiULi4tWeoaqMw'],['الجزء السادس','1ljSYvvoMvBXY6NA3OHq-luhq4fNLmilS'],
-['الجزء السابع','1S9CgW9gKRcNplVlgjMoDSMsW4f_OBE8Q']
+['الجزء السابع','1S9CgW9gKRcNplVlgjMoDSMsW4f_OBE8Q'],['الجزء الثامن','1cgMswbUcfKRYqQI-H6h_fDAy37-3o3BS'],
+['الجزء التاسع','1s7MgWkvd-uu5iPukX8KOGtYhIV13-Ume'],['الجزء العاشر','1g6cn6q6KImTEicSuqLNNzyj4UEY1Yc43'],
+['الجزء الحادي عشر','1mGrrfT1JC-Z5B3WMNMdHByI4_5GXvRDw'],['الجزء الثاني عشر','1k6ycstwAetniHv1NW07w2oQiQB0YdHTV']
     ],
+    embed: true, wip: true,
     oldVideos: [
       ['الجزء الأول','1diKxiHBtmm-XM_IeT-_8mga0Mw_to10D'],['الجزء الثاني','1vEn5IBfHEFyRTwgwXjw_2TH7zPe1LErA'],
       ['الجزء الثالث','1IAsQm28hP6SpwlPUQsQAJfDjVMEa584p'],['الجزء الرابع','12NQXmqV9cfCMIffdMRTSeEIIdYfp-sm7'],
