@@ -42,9 +42,13 @@ const SUBJECTS = [
     lecturer: 'أ.د زينب محمد أمين', accent: '#4cc9f0',
     folder: 'https://drive.google.com/drive/folders/1xRtBHJv-cKPqD4-yZutNNQVjIvdBOR59',
     videos: [
-      ['الجزء الأول','1VlaG0TCw_2yv4hakVIlblllKcfknylAD'],['الجزء الثاني','11-yOmll5I50kc0_zs6A2v7d8k1SBqqq9'],
-      ['الجزء الثالث','1lvJy-e3XsWE5t0_DlUoMPPuzTwweP9U8']
+['الجزء الأول','1DzfKo-UVCZapqDzY6QR5CsF5KRAQGaSR'],['الجزء الثاني','1VAJCaOQMx6x-Dj2ZKrhY6BLL0y-wAQ2K'],
+['الجزء الثالث','1ipP5UnGmLUA10R49g6pi0185h4ScgoYd'],['الجزء الرابع','1_ptgmbeII0_bY0ahKE7KruqVlbR_ie_o'],
+['الجزء الخامس','1SwHAlb075D26XRHL2TKfduQEyyvZamCz'],['الجزء السادس','1_x0Mn1QmH5hAukDuvpnJ9lnbxWTD_wvz'],
+['الجزء السابع','1ZF8AlPFPCogdbANfzOC6II1hBp6TAsB2'],['الجزء الثامن','1jQlLSHrf1xNbGzbJTb3SK6GpYCtbW2Kx'],
+['الجزء التاسع','186JRTj3r_sl9ZPXSaB43dW_OPDVCSPxT']
     ],
+    embed: true,
     pdf: { id: '1vr7WMaM3axelh2-e9M0lYHfT5o3j2MXV', pages: 76 }, ready: true
   },
   {
