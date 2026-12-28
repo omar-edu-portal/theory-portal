@@ -167,7 +167,7 @@
     out += '<div class="study-acc' + (state.videosOpen ? ' is-open' : '') + '">' +
       '<button type="button" class="study-acc-head" data-action="toggle-videos" aria-expanded="' + state.videosOpen + '">' +
       '<span class="study-acc-titles"><span class="study-acc-title">فيديو الشرح</span>' +
-      '<span class="study-acc-sub">' + (s.wip ? (arNum(s.videos.length) + ' جزء جديد' + (s.oldVideos && s.oldVideos.length ? ' · و' + arNum(s.oldVideos.length) + ' جزء قديم كامل' : '')) : (arNum(s.videos.length) + ' ' + partsWord(s.videos.length) + ' · شرح كامل من الكتاب بالعامية')) + '</span></span>' +
+      '<span class="study-acc-sub">' + (s.wip ? (arNum(s.videos.length) + ' ' + partsWord(s.videos.length) + (s.videos.length >= 3 && s.videos.length <= 10 ? ' جديدة' : ' جديد') + (s.oldVideos && s.oldVideos.length ? ' · و' + arNum(s.oldVideos.length) + ' جزء قديم كامل' : '')) : (arNum(s.videos.length) + ' ' + partsWord(s.videos.length) + ' · شرح كامل من الكتاب بالعامية')) + '</span></span>' +
       '<span class="study-acc-chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></button>' +
       (state.videosOpen ? '<div class="study-acc-body"><div class="study-videos">' + videos + '</div>' +
         '<p class="study-hint">' + (s.embed ? 'دوس على الجزء وهيتشغل هنا على طول. اتفرج بالترتيب.' : 'دوس على الجزء وهيتفتح على درايف في تاب جديد. اتفرج بالترتيب.') + '</p>' +

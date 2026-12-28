@@ -10,18 +10,14 @@ const SUBJECTS = [
     folder: 'https://drive.google.com/drive/folders/1h5o4vgkJys9KS_GPRyrDyQ_yCgzI45Ga',
     videos: [
 ['الجزء الأول','1QfUx5RoUQ3vpU5iXBGIicER6uVZoHfjt'],['الجزء الثاني','1yBGd9HqkWMWkr9YxUGfUYLbwiuL9wQ5-'],
-      ['الجزء الثالث','1Ix8i3IRgRLa_FkdIeJARMN5LmF-Nuaa_']
+['الجزء الثالث','1Ix8i3IRgRLa_FkdIeJARMN5LmF-Nuaa_'],['الجزء الرابع','1-J7OGRm75bobaAq5eiWC3kHhiZbmdVJB'],
+['الجزء الخامس','12O7r-0sOLJiWd2nzP22_zL7ws_3P9m0c'],['الجزء السادس','1jw3o8e8o0qITjC4__sdJ3fscDh6UHDPB'],
+['الجزء السابع','1dVeIJUVG3DBgOIh2j-0uxYwaJpiZXwWV'],['الجزء الثامن','1AnLpqpC-umurGSmgu-W6v7D7O-oHF0QN'],
+['الجزء التاسع','1UfckFvT8J8OcRqHa-E9pRG1raGDYz7W8'],['الجزء العاشر','1x8JBsvWLMiUvj_LeXfHlwNnFALH24jz3'],
+['الجزء الحادي عشر','1ahGdc6_mxtw0Fb_NDY3dlCvhp-pPIk76']
     ],
-    oldVideos: [
-      ['الجزء الأول','1YGR0WdH6FWsrkrBNMvo8PcRaLzYf1Mkn'],['الجزء الثاني','1QNMQygqS7nyEOBSfOiZmJyGvfDBTO0zu'],
-      ['الجزء الثالث','1rhv9d2JxHyPVbpTAiBmTG-o2VzxnHRmI'],['الجزء الرابع','1BfWU7Y5UFAD0tl1ZL9fcopyvWiyHwJpT'],
-      ['الجزء الخامس','1JQJfj0PfnR6Lw4GpvqGLULugg-aUNzuF'],['الجزء السادس','1dR-JHTooPtU6hgeOBdqqsQ-BBxzJecpF'],
-      ['الجزء السابع','1K6iZRzKjgTxe9GVPmt5nkFpuiPZD_rO7'],['الجزء الثامن','1AYp5guB36MHmMTK00FEXb1neDgQSecHB'],
-      ['الجزء التاسع','1Pv-eSpMuCl1n4Ms6AhMsQ61XZWHxJHVM'],['الجزء العاشر','1DyEYJ7wZa-RTNl5EJ3lCGbhG-ZI5NdUf'],
-      ['الجزء الحادي عشر','1GnQxaPA6MdwzksHJlCJp-P8puKHojtOA']
-    ],
-    embed: true, wip: true,
-    pdf: { id: '10iHZVZdRm0g3YEkgFFl5sQxKS3idik-j', pages: 46 }, ready: true
+    embed: true,
+    embed: true, pdf: { id: '10iHZVZdRm0g3YEkgFFl5sQxKS3idik-j', pages: 46 }, ready: true
   },
   {
     id: 'manahig', name: 'المناهج وتنظيمها', exam: 'الأحد ٣ يناير ٢٠٢٧ · من ١ الضهر لـ ٣ العصر', examISO: '2027-01-03',
