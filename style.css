@@ -45,6 +45,12 @@ body { color: #f3f7fc; font-family: 'Noto Sans Arabic', 'Segoe UI', Tahoma, sans
 .study-p { font-size: 17px; line-height: 1.95; margin: 0 0 12px; color: #dbe4f0; }
 .study-note { font-size: 15px; color: var(--study-dim); background: rgba(110,168,254,.07); border-right: 3px solid var(--study-accent); padding: 10px 14px; margin: 0 0 14px; line-height: 1.9; border-radius: 8px; }
 .study-hint { font-size: 15px; color: var(--study-dim); margin: 10px 0 0; line-height: 1.8; }
+.study-hint-wip { color: #ffd479; }
+button.study-video { width: 100%; font-family: inherit; text-align: right; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+button.study-video.is-on { background: var(--study-card-2); box-shadow: inset 0 0 0 2px var(--study-accent); }
+.study-player { grid-column: 1 / -1; border: 1px solid var(--study-line); border-radius: 14px; overflow: hidden; background: #000; }
+.study-player-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; }
+.study-player-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
 .study-hello { font-size: 18px; font-weight: 700; color: #9ec5ff; margin: 2px 0 6px; }
 
 .study-link { display: inline-flex; align-items: center; gap: 10px; background: var(--study-accent); color: #05070d;

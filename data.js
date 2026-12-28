@@ -9,13 +9,9 @@ const SUBJECTS = [
     lecturer: 'أ.د أشرف رجب الريدي · أ.م.د سحر برعي · د. أمل رجاء سيف', accent: '#f5a524',
     folder: 'https://drive.google.com/drive/folders/1h5o4vgkJys9KS_GPRyrDyQ_yCgzI45Ga',
     videos: [
-      ['الجزء الأول','1YGR0WdH6FWsrkrBNMvo8PcRaLzYf1Mkn'],['الجزء الثاني','1QNMQygqS7nyEOBSfOiZmJyGvfDBTO0zu'],
-      ['الجزء الثالث','1rhv9d2JxHyPVbpTAiBmTG-o2VzxnHRmI'],['الجزء الرابع','1BfWU7Y5UFAD0tl1ZL9fcopyvWiyHwJpT'],
-      ['الجزء الخامس','1JQJfj0PfnR6Lw4GpvqGLULugg-aUNzuF'],['الجزء السادس','1dR-JHTooPtU6hgeOBdqqsQ-BBxzJecpF'],
-      ['الجزء السابع','1K6iZRzKjgTxe9GVPmt5nkFpuiPZD_rO7'],['الجزء الثامن','1AYp5guB36MHmMTK00FEXb1neDgQSecHB'],
-      ['الجزء التاسع','1Pv-eSpMuCl1n4Ms6AhMsQ61XZWHxJHVM'],['الجزء العاشر','1DyEYJ7wZa-RTNl5EJ3lCGbhG-ZI5NdUf'],
-      ['الجزء الحادي عشر','1GnQxaPA6MdwzksHJlCJp-P8puKHojtOA']
+['الجزء الأول','1QfUx5RoUQ3vpU5iXBGIicER6uVZoHfjt'],['الجزء الثاني','1yBGd9HqkWMWkr9YxUGfUYLbwiuL9wQ5-']
     ],
+    embed: true, wip: true,
     pdf: { id: '10iHZVZdRm0g3YEkgFFl5sQxKS3idik-j', pages: 46 }, ready: true
   },
   {
@@ -23,10 +19,12 @@ const SUBJECTS = [
     lecturer: 'أ.د أشرف رجب الريدي · أ.م.د سحر برعي · د. أمل رجاء سيف', accent: '#a78bfa',
     folder: 'https://drive.google.com/drive/folders/1e19VEX63gHih5y8pqfGiRPUkOoxe0Wuy',
     videos: [
-      ['الجزء الأول','1diKxiHBtmm-XM_IeT-_8mga0Mw_to10D'],['الجزء الثاني','1vEn5IBfHEFyRTwgwXjw_2TH7zPe1LErA'],
-      ['الجزء الثالث','1IAsQm28hP6SpwlPUQsQAJfDjVMEa584p'],['الجزء الرابع','12NQXmqV9cfCMIffdMRTSeEIIdYfp-sm7'],
-      ['الجزء الخامس','1lGtZYkU3oF2rx5I0Q240U96OC6si5t7z'],['الجزء السادس','1k4d30-eMyXqge6R7Zr_A27ZyFak1kt47']
+['الجزء الأول','1jr_wujLdhzA47RRByGxIeg8tUwzJfcfn'],['الجزء الثاني','13_ai2koU4HtZ-ktV2rc9CrJBLQF0gYgA'],
+['الجزء الثالث','16074tfQFelBPHojBniRBG-hSqsm8-EzF'],['الجزء الرابع','1V6f012cyOUeeFi2V7B3R6jgsboteT2TF'],
+['الجزء الخامس','1en8h56Zjio1c05VNLhRiULi4tWeoaqMw'],['الجزء السادس','1ljSYvvoMvBXY6NA3OHq-luhq4fNLmilS'],
+['الجزء السابع','1S9CgW9gKRcNplVlgjMoDSMsW4f_OBE8Q']
     ],
+    embed: true, wip: true,
     pdf: { id: '1TY4fkJpgz2zVn__8wJPiAcgJFvZHAuHY', pages: 102 }, ready: true
   },
   {

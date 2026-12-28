@@ -36,7 +36,8 @@
     picks: [],
     finished: false,
     sheet: false,
-    videosOpen: true
+    videosOpen: true,
+    playing: null
   };
 
   var app = document.getElementById('app');
@@ -132,12 +133,30 @@
       return out + '<p class="study-note">المادة دي لسه بتتجهز — مفيش ملخص ولا فيديو ليها لحد الآن، وهتلاقيها هنا أول ما تيجي.</p>';
     }
 
-    var videos = s.videos.map(function (v, k) {
-      return '<a class="study-video" href="' + v.url + '" target="_blank" rel="noopener" style="border-right-color:' + s.accent + '">' +
-        '<span class="study-video-num">' + arNum(k + 1) + '</span>' +
-        '<span class="study-video-name">' + esc(v.name) + '</span>' +
-        '<span class="study-video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></a>';
-    }).join('');
+    var videos;
+    if (s.embed) {
+      var parts = [];
+      s.videos.forEach(function (v, k) {
+        var on = state.playing === k;
+        parts.push('<button type="button" class="study-video' + (on ? ' is-on' : '') + '" data-action="play-video" data-i="' + k + '" style="border-right-color:' + s.accent + '">' +
+          '<span class="study-video-num">' + arNum(k + 1) + '</span>' +
+          '<span class="study-video-name">' + esc(v.name) + '</span>' +
+          '<span class="study-video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>');
+        if (on) {
+          parts.push('<div class="study-player"><div class="study-player-frame">' +
+            '<iframe src="https://drive.google.com/file/d/' + v.id + '/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="' + esc(v.name) + '"></iframe>' +
+            '</div></div>');
+        }
+      });
+      videos = parts.join('');
+    } else {
+      videos = s.videos.map(function (v, k) {
+        return '<a class="study-video" href="' + v.url + '" target="_blank" rel="noopener" style="border-right-color:' + s.accent + '">' +
+          '<span class="study-video-num">' + arNum(k + 1) + '</span>' +
+          '<span class="study-video-name">' + esc(v.name) + '</span>' +
+          '<span class="study-video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></a>';
+      }).join('');
+    }
 
     out += '<div class="study-acc' + (state.videosOpen ? ' is-open' : '') + '">' +
       '<button type="button" class="study-acc-head" data-action="toggle-videos" aria-expanded="' + state.videosOpen + '">' +
@@ -145,7 +164,8 @@
       '<span class="study-acc-sub">' + arNum(s.videos.length) + ' ' + partsWord(s.videos.length) + ' · شرح كامل من الكتاب بالعامية</span></span>' +
       '<span class="study-acc-chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></button>' +
       (state.videosOpen ? '<div class="study-acc-body"><div class="study-videos">' + videos + '</div>' +
-        '<p class="study-hint">دوس على الجزء وهيتفتح على درايف في تاب جديد. اتفرج بالترتيب.</p></div>' : '') + '</div>';
+        '<p class="study-hint">' + (s.embed ? 'دوس على الجزء وهيتشغل هنا على طول. اتفرج بالترتيب.' : 'دوس على الجزء وهيتفتح على درايف في تاب جديد. اتفرج بالترتيب.') + '</p>' +
+        (s.wip ? '<p class="study-hint study-hint-wip">باقي الأجزاء بتنزل على الموقع أول ما تجهز.</p>' : '') + '</div>' : '') + '</div>';
 
     if (s.pdf) {
       out += '<a class="study-pdfbtn" href="' + drive(s.pdf.id) + '" target="_blank" rel="noopener" style="border-right-color:' + s.accent + '">' +
@@ -242,12 +262,18 @@
       if (!n) return;
       state.name = n; write(NAME_KEY, n); render();
     } else if (a === 'open-subject') {
-      state.subject = el.getAttribute('data-id'); state.quizIdx = null; state.videosOpen = true;
+      state.subject = el.getAttribute('data-id'); state.quizIdx = null; state.videosOpen = true; state.playing = null;
       render(); window.scrollTo(0, 0);
     } else if (a === 'back') {
-      state.subject = null; state.quizIdx = null; render(); window.scrollTo(0, 0);
+      state.subject = null; state.quizIdx = null; state.playing = null; render(); window.scrollTo(0, 0);
     } else if (a === 'toggle-videos') {
       state.videosOpen = !state.videosOpen; render(true);
+    } else if (a === 'play-video') {
+      var vi = +el.getAttribute('data-i');
+      state.playing = state.playing === vi ? null : vi;
+      render(true);
+      var pl = app.querySelector('.study-player');
+      if (pl) pl.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     } else if (a === 'open-quiz') {
       var i = +el.getAttribute('data-i');
       state.quizIdx = state.quizIdx === i ? null : i;
