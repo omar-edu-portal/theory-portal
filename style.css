@@ -46,6 +46,8 @@ body { color: #f3f7fc; font-family: 'Noto Sans Arabic', 'Segoe UI', Tahoma, sans
 .study-note { font-size: 15px; color: var(--study-dim); background: rgba(110,168,254,.07); border-right: 3px solid var(--study-accent); padding: 10px 14px; margin: 0 0 14px; line-height: 1.9; border-radius: 8px; }
 .study-hint { font-size: 15px; color: var(--study-dim); margin: 10px 0 0; line-height: 1.8; }
 .study-hint-wip { color: #ffd479; }
+.study-vgroup { grid-column: 1 / -1; margin: 4px 0 0; font-size: 15px; font-weight: 700; color: #9ec5ff; line-height: 1.7; }
+.study-vgroup + .study-vgroup { margin-top: 10px; }
 button.study-video { width: 100%; font-family: inherit; text-align: right; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 button.study-video.is-on { background: var(--study-card-2); box-shadow: inset 0 0 0 2px var(--study-accent); }
 .study-player { grid-column: 1 / -1; border: 1px solid var(--study-line); border-radius: 14px; overflow: hidden; background: #000; }
