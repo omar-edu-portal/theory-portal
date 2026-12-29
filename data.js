@@ -24,17 +24,17 @@ const SUBJECTS = [
     lecturer: 'أ.د أشرف رجب الريدي · أ.م.د سحر برعي · د. أمل رجاء سيف', accent: '#a78bfa',
     folder: 'https://drive.google.com/drive/folders/1e19VEX63gHih5y8pqfGiRPUkOoxe0Wuy',
     videos: [
-['الجزء الأول','1jr_wujLdhzA47RRByGxIeg8tUwzJfcfn'],['الجزء الثاني','13_ai2koU4HtZ-ktV2rc9CrJBLQF0gYgA'],
-['الجزء الثالث','16074tfQFelBPHojBniRBG-hSqsm8-EzF'],['الجزء الرابع','1V6f012cyOUeeFi2V7B3R6jgsboteT2TF'],
-['الجزء الخامس','11LOJv8OlGj8Xeg7Bu8UNjFAW3Iz-LsaB'],['الجزء السادس','18c9iC83ZNS4LnaAdhSXiRtVAqdw9smyd'],
-['الجزء السابع','1DXXV-OMXUIFpWyP5V9dziUTNdeIFrPNS'],['الجزء الثامن','1MOqrz_77BD5wVWCplNcCO5odZkeUmoWP'],
-['الجزء التاسع','1OATOXG5EnnVj47R3dh77cFuXKvVz-R3q'],['الجزء العاشر','1_gxsj7OP4Gsa4nQULXY3slw0k5Ud6J2W'],
-['الجزء الحادي عشر','1yXDW16pe9HmQYb8RoManaRBDRWkNfxTS'],['الجزء الثاني عشر','1vbIDch5gkY-gQrvB2z67wHEI-1OK5lak'],
-['الجزء الثالث عشر','1sQt6uzRLpUz-4wfdSUcR_CtFW3l8N8m9'],['الجزء الرابع عشر','1OznwY9o4zRpsn5OJWbiZ3maoCgtdPRTi'],
-['الجزء الخامس عشر','1cL7Ya6t9jtlwFB2PdBc61LnS-QDdgFLi'],['الجزء السادس عشر','1Zvdft-3BC6tHqUXPEHyOjbpqySbwqCKg'],
-['الجزء السابع عشر','1BkgEAe0O1qzJyK36wm8paStd9rcffeCj'],['الجزء الثامن عشر','134XXJOD2Ea4cWD4-nsoetrz55aPoAZch'],
-['الجزء التاسع عشر','1ff7wKw0HQQAej5K6ZgkLgWqXV6Viy4Bk'],['الجزء العشرون','1r1BmVOIJy8rzpHIg1JH3EfPn2g6LCeKC'],
-['الجزء الحادي والعشرون','1FTbm6Ywdwb9vK_alfneNFGfMhqFA7Jb-']
+['الجزء الأول','15Cugdqlwbh4R5lBs6z6vd7Q4KaweWv7q'],['الجزء الثاني','16eqEczhEF8tcs-sUh3uKsTjgD7KXmMkX'],
+['الجزء الثالث','1toJoXhhf6oXwZtxK65Ecq-FNueUQHG4r'],['الجزء الرابع','1Bwk74tbM1tiQ1skNKysczym-6zU5Qs7O'],
+['الجزء الخامس','1wKuxdERkCK0gMnADT1WkCjuA9V9-Wz-P'],['الجزء السادس','1rIpAP6PXD1b1YtEjvLxwXAJoy9HLtjdn'],
+['الجزء السابع','18llHpdq6ZXKXaNGG1GDijGeFFdP7ks3B'],['الجزء الثامن','1CC65FCTASAXIli3LlTamUMIlirtSH5R2'],
+['الجزء التاسع','1wJVrewfm6rhXMlT03Ycf2UOFTmoPZqSG'],['الجزء العاشر','1-VJob2arFQOxrMAfaCxGuEGRkX3XsNcS'],
+['الجزء الحادي عشر','18XciLDLoM0R9lCV5h9BeNVcKBqyjCIcE'],['الجزء الثاني عشر','1RTs9Mh82MTIJy5eoy3BG7iRPEO_2cuiB'],
+['الجزء الثالث عشر','1MVRX9BD_pad_NfJzUmBcSfSRQG7bbf3u'],['الجزء الرابع عشر','1gzM-KWRAnlDTK-eYEdH3QBC1A2Hr93As'],
+['الجزء الخامس عشر','1_O5Fd94xPlsKnFkmgK5HflWIsmEVJ3Bh'],['الجزء السادس عشر','18coYwvN08SUCd-LlOSskRJYAPWN1ruZg'],
+['الجزء السابع عشر','100qhbPEaLnecr74Va3AnfDm-TViCVfTT'],['الجزء الثامن عشر','1hYNZv4bnkNRbQUThykD8O7Mt8NJ5usvj'],
+['الجزء التاسع عشر','1bk11wUpVYnRLf7V9mXhRoFS-K1uu8kWC'],['الجزء العشرون','1Sa5xLPH4-0ke-WiGIZEnRFecQPE9hqtk'],
+['الجزء الحادي والعشرون','1jaHiw19kIlvhsmXrbQzH2xBqj771uaVv']
     ],
     embed: true,
     embed: true, embed: true, pdf: { id: '1TY4fkJpgz2zVn__8wJPiAcgJFvZHAuHY', pages: 102 }, ready: true
