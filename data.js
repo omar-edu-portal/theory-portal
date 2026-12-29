@@ -68,15 +68,15 @@ const SUBJECTS = [
     lecturer: 'أ.د ممدوح عبد الحميد إبراهيم', accent: '#f472b6',
     folder: 'https://drive.google.com/drive/folders/1KAO8xWnElyRFF1lwguJF_GK3QH9JiSrS',
     videos: [
-      ['الجزء الأول','1QGEYmB7athrNt1sy6GT54HULcprt8GNC'],
-      ['الجزء الثاني','1fuVhZ9UnbNwEijXS0isIV7esB5hLcieR'],
-      ['الجزء الثالث','1ZoTixdlFBI8B1fgiIRKinSYSyVObcfXq'],
-      ['الجزء الرابع','1hUtOLjnpzI0UWByqMPu2QJXlIrW5Rj-c'],
-      ['الجزء الخامس','1DHQwG8Q5ake5EF8fMSAAse_CwKMnCrc0'],
-      ['الجزء السادس','1hZMrMjEsV1GcPC04sO_neA9R-rtDNLpC'],
-      ['الجزء السابع','1McYmjs-Nr-AFxfe_LTvFq3MLp0yUZ9O4'],
-      ['الجزء الثامن','1q7NOOEPGwA8dgvbozVndUY9TUzMI_kuy'],
-      ['الجزء التاسع','1Cb7vyikY1RCG2r13XuI7azbgz_wQS_wv']
+      ['الجزء الأول','1C8KUQAWrr2bQj9h3JA8YmhEItJdwjZW2'],
+      ['الجزء الثاني','16Cy-Bzmn_VkJUwIN4NG9Uv1eF9CiYx82'],
+      ['الجزء الثالث','1ec1wELH3CF8UFXI6tTodZTBrnLAOWAFc'],
+      ['الجزء الرابع','1NOLVMs1sqzyFlsGrOrRlNDtCZL3y9qD0'],
+      ['الجزء الخامس','1ieLFH1MvPN414W912q0Ax8G2QhnL4W4s'],
+      ['الجزء السادس','1Cr-Lojw4JzITElm9nNznWqVY0npy5y0_'],
+      ['الجزء السابع','1LnQK-imQ1Ya2ykvJoFV3dr9IZ578ZvZ3'],
+      ['الجزء الثامن','1zzBhUUjAh1nqGuJ8Zz3B0m9YFxlrTN9g'],
+      ['الجزء التاسع','1Fh84HUk3TydbesLXDZMkWh9i6JhVmpRL']
     ],
     embed: true,
     pdf: { id: '1iUZHUBKn5srfayLholM6H6TP5fWjL4ML', pages: 52 }, ready: true
