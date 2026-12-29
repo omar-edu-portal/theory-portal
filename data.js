@@ -31,10 +31,10 @@ const SUBJECTS = [
 ['الجزء التاسع','1OATOXG5EnnVj47R3dh77cFuXKvVz-R3q'],['الجزء العاشر','1_gxsj7OP4Gsa4nQULXY3slw0k5Ud6J2W'],
 ['الجزء الحادي عشر','1yXDW16pe9HmQYb8RoManaRBDRWkNfxTS'],['الجزء الثاني عشر','1vbIDch5gkY-gQrvB2z67wHEI-1OK5lak'],
 ['الجزء الثالث عشر','1sQt6uzRLpUz-4wfdSUcR_CtFW3l8N8m9'],['الجزء الرابع عشر','1OznwY9o4zRpsn5OJWbiZ3maoCgtdPRTi'],
-['الجزء الخامس عشر','1cL7Ya6t9jtlwFB2PdBc61LnS-QDdgFLi'],['الجزء السادس عشر','114rIPdskEOMMWPQPqu2LM-J4d6ucKcZe'],
-['الجزء السابع عشر','13644yMFwAmDmNYkDlWv1gl-US7vRzpNq'],['الجزء الثامن عشر','12jyvBGDQXzotptk-45VCJRbPr_I8g8hO'],
-['الجزء التاسع عشر','1zHSmHGxC8wmEJ0Wkw6paArOvtCCyZ0Gb'],['الجزء العشرون','1zK7SCPunPe9De9Q2PNYMK5-Gxyi1OGmF'],
-['الجزء الحادي والعشرون','1oPgeRvXRr1ykQbBSDzUVrp5qpgMr1Zfg']
+['الجزء الخامس عشر','1cL7Ya6t9jtlwFB2PdBc61LnS-QDdgFLi'],['الجزء السادس عشر','1Zvdft-3BC6tHqUXPEHyOjbpqySbwqCKg'],
+['الجزء السابع عشر','1BkgEAe0O1qzJyK36wm8paStd9rcffeCj'],['الجزء الثامن عشر','134XXJOD2Ea4cWD4-nsoetrz55aPoAZch'],
+['الجزء التاسع عشر','1ff7wKw0HQQAej5K6ZgkLgWqXV6Viy4Bk'],['الجزء العشرون','1r1BmVOIJy8rzpHIg1JH3EfPn2g6LCeKC'],
+['الجزء الحادي والعشرون','1FTbm6Ywdwb9vK_alfneNFGfMhqFA7Jb-']
     ],
     embed: true,
     embed: true, embed: true, pdf: { id: '1TY4fkJpgz2zVn__8wJPiAcgJFvZHAuHY', pages: 102 }, ready: true
