@@ -71,7 +71,9 @@ const SUBJECTS = [
       ['الجزء الأول','1QGEYmB7athrNt1sy6GT54HULcprt8GNC'],
       ['الجزء الثاني','1fuVhZ9UnbNwEijXS0isIV7esB5hLcieR'],
       ['الجزء الثالث','1ZoTixdlFBI8B1fgiIRKinSYSyVObcfXq'],
-      ['الجزء الرابع','1hUtOLjnpzI0UWByqMPu2QJXlIrW5Rj-c']
+      ['الجزء الرابع','1hUtOLjnpzI0UWByqMPu2QJXlIrW5Rj-c'],
+      ['الجزء الخامس','1DHQwG8Q5ake5EF8fMSAAse_CwKMnCrc0'],
+      ['الجزء السادس','1hZMrMjEsV1GcPC04sO_neA9R-rtDNLpC']
     ],
     embed: true,
     pdf: { id: '1iUZHUBKn5srfayLholM6H6TP5fWjL4ML', pages: 52 }, ready: true
