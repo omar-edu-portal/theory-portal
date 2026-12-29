@@ -9,7 +9,7 @@ const SUBJECTS = [
     lecturer: 'أ.د أشرف رجب الريدي · أ.م.د سحر برعي · د. أمل رجاء سيف', accent: '#f5a524',
     folder: 'https://drive.google.com/drive/folders/1h5o4vgkJys9KS_GPRyrDyQ_yCgzI45Ga',
     videos: [
-['الجزء الأول','15UvapQi450VsYtRCPBfuRvZfwVtdUhjB'],['الجزء الثاني','1O899USXdlCdpgcl5VHUulCexMWi36Fz8'],
+['الجزء الأول','1j4VknKlEpeQEHQmUffGJh7Ly-PMBS9tE'],['الجزء الثاني','1O899USXdlCdpgcl5VHUulCexMWi36Fz8'],
 ['الجزء الثالث','1DNIBcurKlUTmruU6WQOC06lPC5p-wu1u'],['الجزء الرابع','1tAc0lxKwF5c45c73IK-1O6pQGVigDt0M'],
 ['الجزء الخامس','1LtI-aJXf0zLbDizJF7Jza6bP1hSsJ77e'],['الجزء السادس','1dDXZXXYoDopaq5f9ZOlopMptYtLwDXcA'],
 ['الجزء السابع','1v8N7N6VimQvaFb4aVrwyl81pd-zQCqNr'],['الجزء الثامن','15F-5UDAESbWL5GFkGWNmhSQOOh9eeRkp'],
