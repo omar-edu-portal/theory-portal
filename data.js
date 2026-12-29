@@ -76,7 +76,12 @@ const SUBJECTS = [
       ['الجزء السادس','1Cr-Lojw4JzITElm9nNznWqVY0npy5y0_'],
       ['الجزء السابع','1LnQK-imQ1Ya2ykvJoFV3dr9IZ578ZvZ3'],
       ['الجزء الثامن','1zzBhUUjAh1nqGuJ8Zz3B0m9YFxlrTN9g'],
-      ['الجزء التاسع','1Fh84HUk3TydbesLXDZMkWh9i6JhVmpRL']
+      ['الجزء التاسع','1Fh84HUk3TydbesLXDZMkWh9i6JhVmpRL'],
+      ['الجزء العاشر','19sAqP2Dqk5b9sBExtaGvRWFL6iLA6BK6'],
+      ['الجزء الحادي عشر','1Eb0F1JPOijXJPz48W1S9BZ1I721Qf37i'],
+      ['الجزء الثاني عشر','1OLSxw9WEjYsmvcwsa09PQ6i47wu8busH'],
+      ['الجزء الثالث عشر','1VXduOc_hRpoykNzyFGMT0kTfGenQLv2L'],
+      ['الجزء الرابع عشر','1KvH8CpeM7mt5gat6Adfk5I_3bevxQTbw']
     ],
     embed: true,
     pdf: { id: '1iUZHUBKn5srfayLholM6H6TP5fWjL4ML', pages: 52 }, ready: true
