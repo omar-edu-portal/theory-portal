@@ -9,11 +9,11 @@ const SUBJECTS = [
     lecturer: 'أ.د أشرف رجب الريدي · أ.م.د سحر برعي · د. أمل رجاء سيف', accent: '#f5a524',
     folder: 'https://drive.google.com/drive/folders/1h5o4vgkJys9KS_GPRyrDyQ_yCgzI45Ga',
     videos: [
-['الجزء الأول','1j4VknKlEpeQEHQmUffGJh7Ly-PMBS9tE'],['الجزء الثاني','1O899USXdlCdpgcl5VHUulCexMWi36Fz8'],
-['الجزء الثالث','1DNIBcurKlUTmruU6WQOC06lPC5p-wu1u'],['الجزء الرابع','1tAc0lxKwF5c45c73IK-1O6pQGVigDt0M'],
-['الجزء الخامس','1LtI-aJXf0zLbDizJF7Jza6bP1hSsJ77e'],['الجزء السادس','1dDXZXXYoDopaq5f9ZOlopMptYtLwDXcA'],
-['الجزء السابع','1v8N7N6VimQvaFb4aVrwyl81pd-zQCqNr'],['الجزء الثامن','15F-5UDAESbWL5GFkGWNmhSQOOh9eeRkp'],
-['الجزء التاسع','1PPACHIsX5dtSnFicxzre_FoVP8lgvV9J'],['الجزء العاشر','1h5on_qj7LwH_p3me4d5tebW89YDkqN_U'],
+['الجزء الأول','1j4VknKlEpeQEHQmUffGJh7Ly-PMBS9tE'],['الجزء الثاني','1W7FCG-vcGvj3Zq4WLnqZM7GPDPskRTQ9'],
+['الجزء الثالث','18xAq9PGRoSNnVxficfoeH8jJWoI9BgmD'],['الجزء الرابع','1fv3mY5gXl8wDX5w7qjzAaH1K18GB5SPJ'],
+['الجزء الخامس','1lOreTKtl_dWYM0vQF1-urvDJHjk5s8Bb'],['الجزء السادس','1x5kUCaitMiqW2Dk2mJSFlhxup-ttPcwN'],
+['الجزء السابع','1M1MW8rSmNsxCTHmUjzK1eD9GidBFeW0F'],['الجزء الثامن','1a2FtvNm6NTcY12V--DxtAVhWcRD3wRue'],
+['الجزء التاسع','1lqvqABCoWXdMcc4svMx5xxLYGn2-Oo22'],['الجزء العاشر','1h5on_qj7LwH_p3me4d5tebW89YDkqN_U'],
 ['الجزء الحادي عشر','1ITQXlUdN8cLWqIuS_HYbJrryo4JNDu1U']
     ],
     embed: true,
