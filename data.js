@@ -68,9 +68,12 @@ const SUBJECTS = [
     lecturer: 'أ.د ممدوح عبد الحميد إبراهيم', accent: '#f472b6',
     folder: 'https://drive.google.com/drive/folders/1KAO8xWnElyRFF1lwguJF_GK3QH9JiSrS',
     videos: [
-      ['الجزء الأول','1YZr2VVw6GpW18iaRX7NiG5WQ6I_BfEhO'],['الجزء الثاني','1puLn3TKZ_Ej759QkfT32SFpLiknTTxEo'],
-      ['الجزء الثالث','1mjm6c6Lsz6n8KugFalQxAJspOUKAjrYp']
+      ['الجزء الأول','1QGEYmB7athrNt1sy6GT54HULcprt8GNC'],
+      ['الجزء الثاني','1fuVhZ9UnbNwEijXS0isIV7esB5hLcieR'],
+      ['الجزء الثالث','1ZoTixdlFBI8B1fgiIRKinSYSyVObcfXq'],
+      ['الجزء الرابع','1hUtOLjnpzI0UWByqMPu2QJXlIrW5Rj-c']
     ],
+    embed: true,
     pdf: { id: '1iUZHUBKn5srfayLholM6H6TP5fWjL4ML', pages: 52 }, ready: true
   },
   {
