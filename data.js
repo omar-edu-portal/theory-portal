@@ -58,9 +58,19 @@ const SUBJECTS = [
     lecturer: 'أ.م.د محمد أبو الليل عبد الوكيل', accent: '#34d399',
     folder: 'https://drive.google.com/drive/folders/1fvtyOdlmlJFx6KSwa0lpLdc8iD06Ch1c',
     videos: [
-      ['الجزء الأول','1PWMx0nMcPtepO-2awtwzEgYIp-skKJw2'],['الجزء الثاني','1cbsqLY7yE4l4GzGKMu7hwFG8F_OFytPB'],
-      ['الجزء الثالث','1FegeozwLDrSWa2_MMu55MyK7FCh7anWG'],['الجزء الرابع','1AQJXpifkOyPM_ce06HOlNjl9wCW6gsFM']
+      ['الجزء الأول','1TLPcl3pbuX4cngwqmKQl7hrto1HP83FA'],
+      ['الجزء الثاني','1Xk20yBQbWrH-0vyx_1hjShTcpWn1EFhf'],
+      ['الجزء الثالث','1ROZ-EbKe6dJa5KpI_v7tZH_GanxR5Zsq'],
+      ['الجزء الرابع','1kxp1UBfvQx7udSbUA2a_YJBverMLodCf'],
+      ['الجزء الخامس','1GuxSAzyNWYEazGbmd64TFyzsVjRzx4S0'],
+      ['الجزء السادس','1nLXMnVj50Xj91aNkDj4YS__e2DR8HID7'],
+      ['الجزء السابع','1Fd476oklYUfL4zcy9LryDVGDjuumKz4n'],
+      ['الجزء الثامن','1nP9GrlShcG5JdaXypQELn4z96XLP5eI2'],
+      ['الجزء التاسع','1uv0z2p96wPNYsGLt0S45kcGN2qZnILHL'],
+      ['الجزء العاشر','18qbuYO38mfUlLA9C6Vs_Ri2sFLxVZghJ'],
+      ['الجزء الحادي عشر','1a8kBBokUnyZekhcnMWIBonEBtquWRyvk']
     ],
+    embed: true,
     pdf: { id: '1K3Zup4tpI-qLgXZ4DoSbt8NI9-2vgX-r', pages: 45 }, ready: true
   },
   {
