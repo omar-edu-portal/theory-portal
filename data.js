@@ -43,7 +43,7 @@ const SUBJECTS = [
       ['الجزء السابع عشر','1YUXLEvkKttHpd1-qkpszXLMETQk9yABy'],
       ['الجزء الثامن عشر','1u1TMmLjbkwPu1v3gDvq8UaTk9N1akpZK'],
       ['الجزء التاسع عشر','1-pzY3PnIVS1eLI5Q8DweS6r0BkYsHG3h'],
-      ['الجزء العشرون','1Sa5xLPH4-0ke-WiGIZEnRFecQPE9hqtk'],
+      ['الجزء العشرون','1hI_Yd2_-iPYg6kkA04Vu9sIhexTXrU7A'],
       ['الجزء الحادي والعشرون','1OlyMrvIhYEuOLdc__-cCmFfZMv3PTiBj']
     ],
     embed: true,
